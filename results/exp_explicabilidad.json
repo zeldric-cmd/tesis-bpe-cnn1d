@@ -1,0 +1,345 @@
+{
+  "n_usuarios_analizados": 500,
+  "n_usuarios_validos": 499,
+  "ratio_concentracion": {
+    "promedio": 22.013545989990234,
+    "mediana": 9.586994171142578,
+    "p95": 59.069905090331844,
+    "maximo": 1457.518798828125
+  },
+  "importancia_promedio_por_posicion": [
+    0.07048945392414009,
+    0.08079563830291638,
+    0.08481161243403901,
+    0.11747971028294349,
+    0.11616916419694291,
+    0.11554343004224654,
+    0.1128343169255773,
+    0.10009486227183,
+    0.09536009410607153,
+    0.10642170751329277
+  ],
+  "posicion_mas_influyente_promedio": 4,
+  "ejemplos_cualitativos": [
+    {
+      "usuario_idx": 0,
+      "historial_ultimos_5": [
+        "Original Strawberry Gelatin Snacks",
+        "Veggie & Fruit Pops, Meteorite Mango",
+        "Premium Original Saltine Crackers",
+        "Hazelnut Spread With Skim Milk & Cocoa",
+        "Soft & Smooth Whole Grain White Bread"
+      ],
+      "importancia_posiciones": [
+        0.017398888245224953,
+        0.005834327545017004,
+        0.006898063234984875,
+        0.1861756294965744,
+        0.06243937462568283,
+        0.1480896919965744,
+        0.07046975195407867,
+        0.29022425413131714,
+        0.11908823251724243,
+        0.09338175505399704
+      ],
+      "posicion_mas_influyente": 8,
+      "producto_mas_influyente": "Premium Original Saltine Crackers",
+      "importancia_max": 0.2902,
+      "importancia_min": 0.0058,
+      "ratio": 49.7,
+      "top3_recomendaciones": [
+        "Cola",
+        "Grade A Large White Eggs",
+        "Original Nooks & Crannies English Muffins"
+      ]
+    },
+    {
+      "usuario_idx": 50,
+      "historial_ultimos_5": [
+        "Honey Nut Cheerios",
+        "Organic Ramen Noodles",
+        "Boneless Beef Sirloin Steak",
+        "Frosted berry Strawberry Toaster Pastries",
+        "Grated Parmesan"
+      ],
+      "importancia_posiciones": [
+        0.019069872796535492,
+        0.026782704517245293,
+        0.018799135461449623,
+        0.014900919049978256,
+        0.11882602423429489,
+        0.1656978577375412,
+        0.19251158833503723,
+        0.27459290623664856,
+        0.06774698197841644,
+        0.10107212513685226
+      ],
+      "posicion_mas_influyente": 8,
+      "producto_mas_influyente": "Boneless Beef Sirloin Steak",
+      "importancia_max": 0.2746,
+      "importancia_min": 0.0149,
+      "ratio": 18.4,
+      "top3_recomendaciones": [
+        "Organic Garlic",
+        "Grated Parmesan",
+        "Original Hummus"
+      ]
+    },
+    {
+      "usuario_idx": 100,
+      "historial_ultimos_5": [
+        "Coho Salmon",
+        "Half & Half",
+        "Organic Thompson Seedless Raisins",
+        "Asparagus",
+        "Gluten Free Chocolate Chip Cookies"
+      ],
+      "importancia_posiciones": [
+        0.02801639586687088,
+        0.041302986443042755,
+        0.07787088304758072,
+        0.14555440843105316,
+        0.23300737142562866,
+        0.19340600073337555,
+        0.0642954409122467,
+        0.05737242475152016,
+        0.05567147955298424,
+        0.10350269824266434
+      ],
+      "posicion_mas_influyente": 5,
+      "producto_mas_influyente": "Honey Nut Cheerios",
+      "importancia_max": 0.233,
+      "importancia_min": 0.028,
+      "ratio": 8.3,
+      "top3_recomendaciones": [
+        "Organic Garnet Sweet Potato (Yam)",
+        "Grated Parmesan",
+        "Organic Large Brown Eggs"
+      ]
+    },
+    {
+      "usuario_idx": 150,
+      "historial_ultimos_5": [
+        "15 Grain Whole Grain Bread",
+        "Special K Fruit & Yogurt Cereal",
+        "Crunchy Peanut Butter Energy Bar",
+        "Mini Seedless Watermelon Pack",
+        "Honey Nut Cheerios"
+      ],
+      "importancia_posiciones": [
+        0.05938088148832321,
+        0.07297065854072571,
+        0.01800994761288166,
+        0.07021353393793106,
+        0.06271098554134369,
+        0.027683807536959648,
+        0.06751799583435059,
+        0.37004730105400085,
+        0.10566458851099014,
+        0.14580023288726807
+      ],
+      "posicion_mas_influyente": 8,
+      "producto_mas_influyente": "Crunchy Peanut Butter Energy Bar",
+      "importancia_max": 0.37,
+      "importancia_min": 0.018,
+      "ratio": 20.5,
+      "top3_recomendaciones": [
+        "Fat Free Milk",
+        "Whole Milk",
+        "Vine Ripe Tomatoes"
+      ]
+    },
+    {
+      "usuario_idx": 200,
+      "historial_ultimos_5": [
+        "Bunched Cilantro",
+        "Organic Turmeric",
+        "Boneless Skinless Chicken Thighs",
+        "Sonoma Handmade Style Corn Tortillas",
+        "Red Chile Enchilada Sauce"
+      ],
+      "importancia_posiciones": [
+        0.08675967156887054,
+        0.07415622472763062,
+        0.08569323271512985,
+        0.16400960087776184,
+        0.08190742135047913,
+        0.06027838587760925,
+        0.07287275791168213,
+        0.05003384128212929,
+        0.06807701289653778,
+        0.25621193647384644
+      ],
+      "posicion_mas_influyente": 10,
+      "producto_mas_influyente": "Red Chile Enchilada Sauce",
+      "importancia_max": 0.2562,
+      "importancia_min": 0.05,
+      "ratio": 5.1,
+      "top3_recomendaciones": [
+        "Italian Sparkling Mineral Water",
+        "Frozen Organic Wild Blueberries",
+        "Organic Jalapeno Pepper"
+      ]
+    },
+    {
+      "usuario_idx": 250,
+      "historial_ultimos_5": [
+        "Fresh Mozzarella Ball",
+        "Berry Vanilla Puffs",
+        "Friends Honey, Chocolate & Chocolate Chip Bunny Grahams Whole Grain Snacks",
+        "Gluten Free Chocolate Chip Cookies",
+        "Organic Lightly Salted Brown Rice Cakes"
+      ],
+      "importancia_posiciones": [
+        0.012161742895841599,
+        0.057546209543943405,
+        0.12142472714185715,
+        0.038528986275196075,
+        0.045052025467157364,
+        0.3683444559574127,
+        0.09153475612401962,
+        0.04368309676647186,
+        0.13131453096866608,
+        0.09040948003530502
+      ],
+      "posicion_mas_influyente": 6,
+      "producto_mas_influyente": "Fresh Mozzarella Ball",
+      "importancia_max": 0.3683,
+      "importancia_min": 0.0122,
+      "ratio": 30.3,
+      "top3_recomendaciones": [
+        "Grated Parmesan",
+        "Organic Garlic",
+        "Original Hummus"
+      ]
+    },
+    {
+      "usuario_idx": 300,
+      "historial_ultimos_5": [
+        "Four Cheese Thin Crust Pizza",
+        "Thin Crust Pepperoni Pizza",
+        "Organic Asparagus Spears",
+        "Homemade Hot Arrabbiata Fra Diavolo Sauce",
+        "Four Cheese Thin Crust Pizza"
+      ],
+      "importancia_posiciones": [
+        0.05428744852542877,
+        0.046121563762426376,
+        0.09206009656190872,
+        0.11236021667718887,
+        0.11733243614435196,
+        0.06198039650917053,
+        0.15201902389526367,
+        0.12280149757862091,
+        0.10314801335334778,
+        0.13788926601409912
+      ],
+      "posicion_mas_influyente": 7,
+      "producto_mas_influyente": "Thin Crust Pepperoni Pizza",
+      "importancia_max": 0.152,
+      "importancia_min": 0.0461,
+      "ratio": 3.3,
+      "top3_recomendaciones": [
+        "Grated Parmesan",
+        "Organic Garlic",
+        "Original Hummus"
+      ]
+    },
+    {
+      "usuario_idx": 350,
+      "historial_ultimos_5": [
+        "Organic Spring Mix Salad",
+        "Muscat Grapes",
+        "Russet Potato",
+        "Banana",
+        "Muscat Grapes"
+      ],
+      "importancia_posiciones": [
+        0.026934495195746422,
+        0.03219374641776085,
+        0.08095086365938187,
+        0.12642204761505127,
+        0.13040277361869812,
+        0.20639194548130035,
+        0.09129418432712555,
+        0.13805517554283142,
+        0.07977098971605301,
+        0.08758378773927689
+      ],
+      "posicion_mas_influyente": 6,
+      "producto_mas_influyente": "Organic Spring Mix Salad",
+      "importancia_max": 0.2064,
+      "importancia_min": 0.0269,
+      "ratio": 7.7,
+      "top3_recomendaciones": [
+        "Organic Whole Milk",
+        "Organic Yellow Onion",
+        "Organic Grape Tomatoes"
+      ]
+    },
+    {
+      "usuario_idx": 400,
+      "historial_ultimos_5": [
+        "Total 0% Greek Yogurt",
+        "Organic Zucchini Spirals",
+        "Vanilla Bean Light Ice Cream",
+        "Ice Cream Chocolate Mocha Chip",
+        "Strawberries"
+      ],
+      "importancia_posiciones": [
+        0.07386571913957596,
+        0.046845048666000366,
+        0.15594600141048431,
+        0.03475364297628403,
+        0.03790569677948952,
+        0.16432663798332214,
+        0.15871970355510712,
+        0.14335614442825317,
+        0.11148202419281006,
+        0.07279939204454422
+      ],
+      "posicion_mas_influyente": 6,
+      "producto_mas_influyente": "Total 0% Greek Yogurt",
+      "importancia_max": 0.1643,
+      "importancia_min": 0.0348,
+      "ratio": 4.7,
+      "top3_recomendaciones": [
+        "Organic Red Onion",
+        "Organic Hass Avocado",
+        "Organic Yellow Onion"
+      ]
+    },
+    {
+      "usuario_idx": 450,
+      "historial_ultimos_5": [
+        "Organic Strawberries",
+        "Celery Hearts",
+        "Chicken Breast Cutlets",
+        "Organic Baby Arugula",
+        "Pure Coconut Water"
+      ],
+      "importancia_posiciones": [
+        0.013151710852980614,
+        0.11784247308969498,
+        0.299322247505188,
+        0.1953740417957306,
+        0.14093117415905,
+        0.12444297224283218,
+        0.0586625412106514,
+        0.035928837954998016,
+        0.008587903343141079,
+        0.005756211467087269
+      ],
+      "posicion_mas_influyente": 3,
+      "producto_mas_influyente": "Organic Grape Tomatoes",
+      "importancia_max": 0.2993,
+      "importancia_min": 0.0058,
+      "ratio": 52.0,
+      "top3_recomendaciones": [
+        "Organic Garnet Sweet Potato (Yam)",
+        "Grated Parmesan",
+        "Organic Garlic"
+      ]
+    }
+  ]
+}

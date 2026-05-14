@@ -1,0 +1,56 @@
+{
+  "sin_bpe": {
+    "nombre": "Sin BPE (palabras completas)",
+    "kernels": [
+      3,
+      5,
+      7
+    ],
+    "val_HR10": 0.82770561345165,
+    "test_HR10": 0.8001514627681467,
+    "test_MRR10": 0.4496678367836235,
+    "test_NDCG10": 0.5335635644227046,
+    "test_HR10_nr": 0.7448537210763163,
+    "tiempo_min": 34.8
+  },
+  "sin_fasttext": {
+    "nombre": "Sin FastText (aleatorio)",
+    "kernels": [
+      3,
+      5,
+      7
+    ],
+    "val_HR10": 0.8273214687498285,
+    "test_HR10": 0.8000856093906916,
+    "test_MRR10": 0.45065936347484215,
+    "test_NDCG10": 0.5343027282185184,
+    "test_HR10_nr": 0.7449155073165206,
+    "tiempo_min": 37.6
+  },
+  "kernel_unico": {
+    "nombre": "Kernel \u00fanico k=5",
+    "kernels": [
+      5
+    ],
+    "val_HR10": 0.8279964658687432,
+    "test_HR10": 0.8007441431652426,
+    "test_MRR10": 0.45010430051300304,
+    "test_NDCG10": 0.534030031871158,
+    "test_HR10_nr": 0.7454406903582572,
+    "tiempo_min": 25.9
+  },
+  "completo": {
+    "nombre": "Completo (BPE + FastText + k=3,5,7)",
+    "kernels": [
+      3,
+      5,
+      7
+    ],
+    "val_HR10": 0.8268769584520066,
+    "test_HR10": 0.8000362193576003,
+    "test_MRR10": 0.44951102125086756,
+    "test_NDCG10": 0.5334432868868407,
+    "test_HR10_nr": 0.7447713394227106,
+    "tiempo_min": 35.7
+  }
+}

@@ -1,0 +1,36 @@
+# Datos raw (muy grandes, no van a GitHub)
+data/raw/
+
+# Dataset procesado (se puede regenerar con los notebooks)
+data/processed/historial_usuarios.pkl
+data/processed/negativos_val.pkl
+data/processed/negativos_test.pkl
+data/processed/producto_embeddings.npy
+data/processed/producto_ids.npy
+
+# Modelos entrenados (pesados)
+experiments/*.pt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Conda/pip
+.env
+.venv
+env/
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Jupyter checkpoints
+.ipynb_checkpoints/

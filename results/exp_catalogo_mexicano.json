@@ -1,0 +1,1336 @@
+{
+  "n_productos": 63,
+  "cobertura": {
+    "promedio_bpe": 100.0,
+    "promedio_word": 100.0,
+    "mejora_pp": 0.0,
+    "productos": [
+      {
+        "id": "MX001",
+        "nombre": "Leche Entera Lala 1 Litro",
+        "categoria": "Lacteos",
+        "tokens_bpe": [
+          "leche",
+          "ent",
+          "era",
+          "l",
+          "ala",
+          "1",
+          "lit",
+          "ro"
+        ],
+        "n_tokens": 8,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX002",
+        "nombre": "Leche Deslactosada Lala 1 Litro",
+        "categoria": "Lacteos",
+        "tokens_bpe": [
+          "leche",
+          "des",
+          "lac",
+          "to",
+          "s",
+          "ada",
+          "l",
+          "ala",
+          "1",
+          "lit",
+          "ro"
+        ],
+        "n_tokens": 11,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX003",
+        "nombre": "Leche Semidescremada Alpura 1 Litro",
+        "categoria": "Lacteos",
+        "tokens_bpe": [
+          "leche",
+          "semi",
+          "des",
+          "cre",
+          "m",
+          "ada",
+          "al",
+          "pura",
+          "1",
+          "lit",
+          "ro"
+        ],
+        "n_tokens": 11,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX004",
+        "nombre": "Leche Condensada La Lechera 387g",
+        "categoria": "Lacteos",
+        "tokens_bpe": [
+          "leche",
+          "conden",
+          "s",
+          "ada",
+          "la",
+          "lecher",
+          "a",
+          "38",
+          "7",
+          "g"
+        ],
+        "n_tokens": 10,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX005",
+        "nombre": "Yogurt Natural Lala Sin Azucar 900g",
+        "categoria": "Lacteos",
+        "tokens_bpe": [
+          "yogurt",
+          "natural",
+          "l",
+          "ala",
+          "sin",
+          "a",
+          "zuc",
+          "ar",
+          "9",
+          "00",
+          "g"
+        ],
+        "n_tokens": 11,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX006",
+        "nombre": "Yogurt Griego Alpura Fresa 150g",
+        "categoria": "Lacteos",
+        "tokens_bpe": [
+          "yogurt",
+          "gri",
+          "e",
+          "go",
+          "al",
+          "pura",
+          "fre",
+          "sa",
+          "150",
+          "g"
+        ],
+        "n_tokens": 10,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX007",
+        "nombre": "Crema Acida Lala 200ml",
+        "categoria": "Lacteos",
+        "tokens_bpe": [
+          "crema",
+          "acid",
+          "a",
+          "l",
+          "ala",
+          "200",
+          "ml"
+        ],
+        "n_tokens": 7,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX008",
+        "nombre": "Queso Oaxaca Lala 400g",
+        "categoria": "Lacteos",
+        "tokens_bpe": [
+          "queso",
+          "oaxaca",
+          "l",
+          "ala",
+          "400",
+          "g"
+        ],
+        "n_tokens": 6,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX009",
+        "nombre": "Queso Manchego Rebanado Alpura 200g",
+        "categoria": "Lacteos",
+        "tokens_bpe": [
+          "queso",
+          "manchego",
+          "re",
+          "ban",
+          "ado",
+          "al",
+          "pura",
+          "200",
+          "g"
+        ],
+        "n_tokens": 9,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX010",
+        "nombre": "Harina de Maiz Maseca 1kg",
+        "categoria": "Cereales",
+        "tokens_bpe": [
+          "harina",
+          "de",
+          "maiz",
+          "ma",
+          "se",
+          "ca",
+          "1",
+          "k",
+          "g"
+        ],
+        "n_tokens": 9,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX011",
+        "nombre": "Harina para Tamales Maseca 1kg",
+        "categoria": "Cereales",
+        "tokens_bpe": [
+          "harina",
+          "par",
+          "a",
+          "tamales",
+          "ma",
+          "se",
+          "ca",
+          "1",
+          "k",
+          "g"
+        ],
+        "n_tokens": 10,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX012",
+        "nombre": "Tortillas de Maiz Mision 30 piezas",
+        "categoria": "Cereales",
+        "tokens_bpe": [
+          "tortillas",
+          "de",
+          "maiz",
+          "mi",
+          "sion",
+          "30",
+          "pie",
+          "za",
+          "s"
+        ],
+        "n_tokens": 9,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX013",
+        "nombre": "Pan Blanco Bimbo Grande 680g",
+        "categoria": "Cereales",
+        "tokens_bpe": [
+          "pan",
+          "blanco",
+          "bi",
+          "m",
+          "bo",
+          "grande",
+          "6",
+          "80",
+          "g"
+        ],
+        "n_tokens": 9,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX014",
+        "nombre": "Pan Integral Bimbo 460g",
+        "categoria": "Cereales",
+        "tokens_bpe": [
+          "pan",
+          "in",
+          "tegr",
+          "al",
+          "bi",
+          "m",
+          "bo",
+          "4",
+          "60",
+          "g"
+        ],
+        "n_tokens": 10,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX015",
+        "nombre": "Arroz Morelos Extra 1kg",
+        "categoria": "Cereales",
+        "tokens_bpe": [
+          "arro",
+          "z",
+          "more",
+          "los",
+          "extra",
+          "1",
+          "k",
+          "g"
+        ],
+        "n_tokens": 8,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX016",
+        "nombre": "Avena Quaker Tradicional 1kg",
+        "categoria": "Cereales",
+        "tokens_bpe": [
+          "aven",
+          "a",
+          "qu",
+          "ak",
+          "er",
+          "tra",
+          "dic",
+          "ional",
+          "1",
+          "k",
+          "g"
+        ],
+        "n_tokens": 11,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX017",
+        "nombre": "Galletas Marias Gamesa 400g",
+        "categoria": "Cereales",
+        "tokens_bpe": [
+          "gal",
+          "le",
+          "ta",
+          "s",
+          "maria",
+          "s",
+          "g",
+          "am",
+          "es",
+          "a",
+          "400",
+          "g"
+        ],
+        "n_tokens": 12,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX018",
+        "nombre": "Frijol Negro La Sierra 560g",
+        "categoria": "Leguminosas",
+        "tokens_bpe": [
+          "fri",
+          "j",
+          "ol",
+          "negro",
+          "la",
+          "sierra",
+          "5",
+          "60",
+          "g"
+        ],
+        "n_tokens": 9,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX019",
+        "nombre": "Frijol Pinto La Sierra 560g",
+        "categoria": "Leguminosas",
+        "tokens_bpe": [
+          "fri",
+          "j",
+          "ol",
+          "pinto",
+          "la",
+          "sierra",
+          "5",
+          "60",
+          "g"
+        ],
+        "n_tokens": 9,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX020",
+        "nombre": "Frijol Bayo Flor de Mayo 1kg",
+        "categoria": "Leguminosas",
+        "tokens_bpe": [
+          "fri",
+          "j",
+          "ol",
+          "ba",
+          "yo",
+          "flor",
+          "de",
+          "mayo",
+          "1",
+          "k",
+          "g"
+        ],
+        "n_tokens": 11,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX021",
+        "nombre": "Lenteja Verde La Perla 500g",
+        "categoria": "Leguminosas",
+        "tokens_bpe": [
+          "len",
+          "te",
+          "ja",
+          "verde",
+          "la",
+          "per",
+          "la",
+          "500",
+          "g"
+        ],
+        "n_tokens": 9,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX022",
+        "nombre": "Garbanzo Pelado La Perla 500g",
+        "categoria": "Leguminosas",
+        "tokens_bpe": [
+          "garbanzo",
+          "pe",
+          "la",
+          "do",
+          "la",
+          "per",
+          "la",
+          "500",
+          "g"
+        ],
+        "n_tokens": 9,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX023",
+        "nombre": "Aceite Vegetal 1-2-3 Girasol 1 Litro",
+        "categoria": "Aceites",
+        "tokens_bpe": [
+          "ac",
+          "e",
+          "ite",
+          "veget",
+          "al",
+          "1",
+          "-",
+          "2",
+          "-",
+          "3",
+          "gi",
+          "ra",
+          "sol",
+          "1",
+          "lit",
+          "ro"
+        ],
+        "n_tokens": 16,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX024",
+        "nombre": "Aceite de Maiz Mazola 900ml",
+        "categoria": "Aceites",
+        "tokens_bpe": [
+          "ac",
+          "e",
+          "ite",
+          "de",
+          "maiz",
+          "ma",
+          "zola",
+          "9",
+          "00",
+          "ml"
+        ],
+        "n_tokens": 10,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX025",
+        "nombre": "Mantequilla Lala Sin Sal 90g",
+        "categoria": "Grasas",
+        "tokens_bpe": [
+          "m",
+          "ante",
+          "qu",
+          "illa",
+          "l",
+          "ala",
+          "sin",
+          "sal",
+          "90",
+          "g"
+        ],
+        "n_tokens": 10,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX026",
+        "nombre": "Margarina Primavera Con Sal 250g",
+        "categoria": "Grasas",
+        "tokens_bpe": [
+          "margar",
+          "ina",
+          "primavera",
+          "con",
+          "sal",
+          "250",
+          "g"
+        ],
+        "n_tokens": 7,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX027",
+        "nombre": "Atun en Agua Dolores 140g",
+        "categoria": "Proteinas",
+        "tokens_bpe": [
+          "at",
+          "un",
+          "en",
+          "ag",
+          "u",
+          "a",
+          "do",
+          "lo",
+          "res",
+          "1",
+          "40",
+          "g"
+        ],
+        "n_tokens": 12,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX028",
+        "nombre": "Atun en Aceite Herdez 140g",
+        "categoria": "Proteinas",
+        "tokens_bpe": [
+          "at",
+          "un",
+          "en",
+          "ac",
+          "e",
+          "ite",
+          "her",
+          "de",
+          "z",
+          "1",
+          "40",
+          "g"
+        ],
+        "n_tokens": 12,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX029",
+        "nombre": "Sardina en Tomate Calmex 215g",
+        "categoria": "Proteinas",
+        "tokens_bpe": [
+          "sard",
+          "ina",
+          "en",
+          "tom",
+          "ate",
+          "cal",
+          "mex",
+          "2",
+          "15",
+          "g"
+        ],
+        "n_tokens": 10,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX030",
+        "nombre": "Jamon de Pavo FUD Rebanado 200g",
+        "categoria": "Proteinas",
+        "tokens_bpe": [
+          "j",
+          "amon",
+          "de",
+          "pa",
+          "v",
+          "o",
+          "fu",
+          "d",
+          "re",
+          "ban",
+          "ado",
+          "200",
+          "g"
+        ],
+        "n_tokens": 13,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX031",
+        "nombre": "Salchicha Viena FUD 500g",
+        "categoria": "Proteinas",
+        "tokens_bpe": [
+          "sal",
+          "chic",
+          "ha",
+          "vi",
+          "ena",
+          "fu",
+          "d",
+          "500",
+          "g"
+        ],
+        "n_tokens": 9,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX032",
+        "nombre": "Chorizo San Manuel 200g",
+        "categoria": "Proteinas",
+        "tokens_bpe": [
+          "chorizo",
+          "san",
+          "manu",
+          "el",
+          "200",
+          "g"
+        ],
+        "n_tokens": 6,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX033",
+        "nombre": "Jitomate Saladette Fresco 1kg",
+        "categoria": "Verduras",
+        "tokens_bpe": [
+          "j",
+          "it",
+          "om",
+          "ate",
+          "salad",
+          "ette",
+          "fresco",
+          "1",
+          "k",
+          "g"
+        ],
+        "n_tokens": 10,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX034",
+        "nombre": "Cebolla Blanca Fresca 1kg",
+        "categoria": "Verduras",
+        "tokens_bpe": [
+          "ce",
+          "bol",
+          "la",
+          "blan",
+          "ca",
+          "fresca",
+          "1",
+          "k",
+          "g"
+        ],
+        "n_tokens": 9,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX035",
+        "nombre": "Chile Serrano Fresco 200g",
+        "categoria": "Verduras",
+        "tokens_bpe": [
+          "chile",
+          "serrano",
+          "fresco",
+          "200",
+          "g"
+        ],
+        "n_tokens": 5,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX036",
+        "nombre": "Aguacate Hass Fresco 500g",
+        "categoria": "Verduras",
+        "tokens_bpe": [
+          "ag",
+          "u",
+          "ac",
+          "ate",
+          "hass",
+          "fresco",
+          "500",
+          "g"
+        ],
+        "n_tokens": 8,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX037",
+        "nombre": "Platano Tabasco Fresco 1kg",
+        "categoria": "Frutas",
+        "tokens_bpe": [
+          "plat",
+          "ano",
+          "ta",
+          "bas",
+          "co",
+          "fresco",
+          "1",
+          "k",
+          "g"
+        ],
+        "n_tokens": 9,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX038",
+        "nombre": "Manzana Golden Fresca 1kg",
+        "categoria": "Frutas",
+        "tokens_bpe": [
+          "man",
+          "z",
+          "ana",
+          "golden",
+          "fresca",
+          "1",
+          "k",
+          "g"
+        ],
+        "n_tokens": 8,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX039",
+        "nombre": "Naranja Valencia Fresca 1kg",
+        "categoria": "Frutas",
+        "tokens_bpe": [
+          "n",
+          "aran",
+          "ja",
+          "valencia",
+          "fresca",
+          "1",
+          "k",
+          "g"
+        ],
+        "n_tokens": 8,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX040",
+        "nombre": "Limon Persa Fresco 500g",
+        "categoria": "Frutas",
+        "tokens_bpe": [
+          "limon",
+          "per",
+          "sa",
+          "fresco",
+          "500",
+          "g"
+        ],
+        "n_tokens": 6,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX041",
+        "nombre": "Salsa Roja Casera Herdez 453g",
+        "categoria": "Condimentos",
+        "tokens_bpe": [
+          "salsa",
+          "roja",
+          "casera",
+          "her",
+          "de",
+          "z",
+          "45",
+          "3",
+          "g"
+        ],
+        "n_tokens": 9,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX042",
+        "nombre": "Salsa Verde Herdez 453g",
+        "categoria": "Condimentos",
+        "tokens_bpe": [
+          "salsa",
+          "verde",
+          "her",
+          "de",
+          "z",
+          "45",
+          "3",
+          "g"
+        ],
+        "n_tokens": 8,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX043",
+        "nombre": "Chile Chipotle en Adobo La Costena 220g",
+        "categoria": "Condimentos",
+        "tokens_bpe": [
+          "chile",
+          "chipotle",
+          "en",
+          "adobo",
+          "la",
+          "co",
+          "st",
+          "ena",
+          "2",
+          "20",
+          "g"
+        ],
+        "n_tokens": 11,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX044",
+        "nombre": "Chiles Jalapenos La Costena 380g",
+        "categoria": "Condimentos",
+        "tokens_bpe": [
+          "chiles",
+          "jalapenos",
+          "la",
+          "co",
+          "st",
+          "ena",
+          "3",
+          "80",
+          "g"
+        ],
+        "n_tokens": 9,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX045",
+        "nombre": "Caldo de Pollo Knorr Suiza 192g",
+        "categoria": "Condimentos",
+        "tokens_bpe": [
+          "cal",
+          "do",
+          "de",
+          "pol",
+          "lo",
+          "k",
+          "nor",
+          "r",
+          "suiza",
+          "1",
+          "92",
+          "g"
+        ],
+        "n_tokens": 12,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX046",
+        "nombre": "Sazonador Maggi Jugo Salsa 750ml",
+        "categoria": "Condimentos",
+        "tokens_bpe": [
+          "sazon",
+          "ad",
+          "or",
+          "magg",
+          "i",
+          "ju",
+          "go",
+          "salsa",
+          "750",
+          "ml"
+        ],
+        "n_tokens": 10,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX047",
+        "nombre": "Mayonesa McCormick 400g",
+        "categoria": "Condimentos",
+        "tokens_bpe": [
+          "mayon",
+          "es",
+          "a",
+          "mc",
+          "cor",
+          "mick",
+          "400",
+          "g"
+        ],
+        "n_tokens": 8,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX048",
+        "nombre": "Agua Purificada Ciel 1.5 Litros",
+        "categoria": "Bebidas",
+        "tokens_bpe": [
+          "ag",
+          "u",
+          "a",
+          "pur",
+          "if",
+          "ic",
+          "ada",
+          "ci",
+          "el",
+          "1",
+          ".",
+          "5",
+          "lit",
+          "ros"
+        ],
+        "n_tokens": 14,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX049",
+        "nombre": "Jugo de Naranja Del Valle 1 Litro",
+        "categoria": "Bebidas",
+        "tokens_bpe": [
+          "ju",
+          "go",
+          "de",
+          "n",
+          "aran",
+          "ja",
+          "del",
+          "val",
+          "le",
+          "1",
+          "lit",
+          "ro"
+        ],
+        "n_tokens": 12,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX050",
+        "nombre": "Cafe Soluble Nescafe Clasico 200g",
+        "categoria": "Bebidas",
+        "tokens_bpe": [
+          "cafe",
+          "so",
+          "lu",
+          "ble",
+          "nes",
+          "cafe",
+          "clasico",
+          "200",
+          "g"
+        ],
+        "n_tokens": 9,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX051",
+        "nombre": "Detergente Roma Multiusos 900g",
+        "categoria": "Limpieza",
+        "tokens_bpe": [
+          "detergent",
+          "e",
+          "roma",
+          "multi",
+          "u",
+          "so",
+          "s",
+          "9",
+          "00",
+          "g"
+        ],
+        "n_tokens": 10,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX052",
+        "nombre": "Jabon de Barra Zote Blanco 400g",
+        "categoria": "Limpieza",
+        "tokens_bpe": [
+          "ja",
+          "bon",
+          "de",
+          "bar",
+          "ra",
+          "z",
+          "ote",
+          "blanco",
+          "400",
+          "g"
+        ],
+        "n_tokens": 10,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX053",
+        "nombre": "Cloro Cloralex Regular 1 Litro",
+        "categoria": "Limpieza",
+        "tokens_bpe": [
+          "cl",
+          "oro",
+          "cl",
+          "or",
+          "ale",
+          "x",
+          "regular",
+          "1",
+          "lit",
+          "ro"
+        ],
+        "n_tokens": 10,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX054",
+        "nombre": "Papel Higienico Petalo 4 Rollos",
+        "categoria": "Higiene",
+        "tokens_bpe": [
+          "pap",
+          "el",
+          "h",
+          "ig",
+          "i",
+          "en",
+          "ico",
+          "pet",
+          "alo",
+          "4",
+          "rol",
+          "los"
+        ],
+        "n_tokens": 12,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX055",
+        "nombre": "Maiz Amarillo Del Fuerte 400g",
+        "categoria": "Enlatados",
+        "tokens_bpe": [
+          "maiz",
+          "am",
+          "ar",
+          "illo",
+          "del",
+          "fu",
+          "er",
+          "te",
+          "400",
+          "g"
+        ],
+        "n_tokens": 10,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX056",
+        "nombre": "Pure de Tomate Herdez 210g",
+        "categoria": "Enlatados",
+        "tokens_bpe": [
+          "pure",
+          "de",
+          "tom",
+          "ate",
+          "her",
+          "de",
+          "z",
+          "2",
+          "10",
+          "g"
+        ],
+        "n_tokens": 10,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX057",
+        "nombre": "Elote en Grano Del Fuerte 400g",
+        "categoria": "Enlatados",
+        "tokens_bpe": [
+          "el",
+          "ote",
+          "en",
+          "gran",
+          "o",
+          "del",
+          "fu",
+          "er",
+          "te",
+          "400",
+          "g"
+        ],
+        "n_tokens": 11,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX058",
+        "nombre": "Chile Verde en Rajas La Costena 220g",
+        "categoria": "Enlatados",
+        "tokens_bpe": [
+          "chile",
+          "verde",
+          "en",
+          "ra",
+          "jas",
+          "la",
+          "co",
+          "st",
+          "ena",
+          "2",
+          "20",
+          "g"
+        ],
+        "n_tokens": 12,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX059",
+        "nombre": "Sabritas Original 45g",
+        "categoria": "Botanas",
+        "tokens_bpe": [
+          "sa",
+          "br",
+          "itas",
+          "original",
+          "45",
+          "g"
+        ],
+        "n_tokens": 6,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX060",
+        "nombre": "Doritos Nacho 45g",
+        "categoria": "Botanas",
+        "tokens_bpe": [
+          "doritos",
+          "nacho",
+          "45",
+          "g"
+        ],
+        "n_tokens": 4,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX061",
+        "nombre": "Mazapan De la Rosa 30g",
+        "categoria": "Dulces",
+        "tokens_bpe": [
+          "ma",
+          "zap",
+          "an",
+          "de",
+          "la",
+          "rosa",
+          "30",
+          "g"
+        ],
+        "n_tokens": 8,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX062",
+        "nombre": "Pasta Dental Colgate Triple Accion 75ml",
+        "categoria": "Higiene Personal",
+        "tokens_bpe": [
+          "pasta",
+          "dental",
+          "col",
+          "g",
+          "ate",
+          "triple",
+          "ac",
+          "c",
+          "ion",
+          "75",
+          "ml"
+        ],
+        "n_tokens": 11,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      },
+      {
+        "id": "MX063",
+        "nombre": "Shampoo Head Shoulders 375ml",
+        "categoria": "Higiene Personal",
+        "tokens_bpe": [
+          "shampoo",
+          "head",
+          "shoulders",
+          "3",
+          "75",
+          "ml"
+        ],
+        "n_tokens": 6,
+        "cobertura_bpe": 100.0,
+        "cobertura_word": 100.0
+      }
+    ]
+  },
+  "discriminacion_lexica": {
+    "promedio_relacionados": 0.957,
+    "promedio_no_relacionados": 0.8398,
+    "diferencia": 0.1172,
+    "pares": [
+      {
+        "p1": "Leche Entera Lala 1 Litro",
+        "p2": "Leche Deslactosada Lala 1 Litro",
+        "tipo": "Variante lactea misma marca",
+        "relacionados": true,
+        "similitud": 0.9554
+      },
+      {
+        "p1": "Leche Entera Lala 1 Litro",
+        "p2": "Leche Semidescremada Alpura 1 Litro",
+        "tipo": "Variante lactea distinta marca",
+        "relacionados": true,
+        "similitud": 0.9153
+      },
+      {
+        "p1": "Frijol Negro La Sierra 560g",
+        "p2": "Frijol Pinto La Sierra 560g",
+        "tipo": "Variante leguminosa misma marca",
+        "relacionados": true,
+        "similitud": 0.9982
+      },
+      {
+        "p1": "Frijol Negro La Sierra 560g",
+        "p2": "Frijol Bayo Flor de Mayo 1kg",
+        "tipo": "Variante leguminosa distinta marca",
+        "relacionados": true,
+        "similitud": 0.9724
+      },
+      {
+        "p1": "Yogurt Natural Lala Sin Azucar 900g",
+        "p2": "Yogurt Griego Alpura Fresa 150g",
+        "tipo": "Variante yogurt distinta marca",
+        "relacionados": true,
+        "similitud": 0.8866
+      },
+      {
+        "p1": "Harina de Maiz Maseca 1kg",
+        "p2": "Harina para Tamales Maseca 1kg",
+        "tipo": "Variante harina misma marca",
+        "relacionados": true,
+        "similitud": 0.9819
+      },
+      {
+        "p1": "Atun en Agua Dolores 140g",
+        "p2": "Atun en Aceite Herdez 140g",
+        "tipo": "Variante atun distinta marca",
+        "relacionados": true,
+        "similitud": 0.9469
+      },
+      {
+        "p1": "Salsa Roja Casera Herdez 453g",
+        "p2": "Salsa Verde Herdez 453g",
+        "tipo": "Variante salsa misma marca",
+        "relacionados": true,
+        "similitud": 0.9979
+      },
+      {
+        "p1": "Pan Blanco Bimbo Grande 680g",
+        "p2": "Pan Integral Bimbo 460g",
+        "tipo": "Variante pan misma marca",
+        "relacionados": true,
+        "similitud": 0.9838
+      },
+      {
+        "p1": "Maiz Amarillo Del Fuerte 400g",
+        "p2": "Elote en Grano Del Fuerte 400g",
+        "tipo": "Variante maiz misma marca",
+        "relacionados": true,
+        "similitud": 0.9318
+      },
+      {
+        "p1": "Leche Entera Lala 1 Litro",
+        "p2": "Frijol Negro La Sierra 560g",
+        "tipo": "No relacionados - lacteo vs leguminosa",
+        "relacionados": false,
+        "similitud": 0.8935
+      },
+      {
+        "p1": "Yogurt Griego Alpura Fresa 150g",
+        "p2": "Cloro Cloralex Regular 1 Litro",
+        "tipo": "No relacionados - alimento vs limpieza",
+        "relacionados": false,
+        "similitud": 0.8163
+      },
+      {
+        "p1": "Pan Blanco Bimbo Grande 680g",
+        "p2": "Shampoo Head Shoulders 375ml",
+        "tipo": "No relacionados - alimento vs higiene",
+        "relacionados": false,
+        "similitud": 0.8097
+      }
+    ]
+  }
+}

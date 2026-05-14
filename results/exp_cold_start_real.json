@@ -1,0 +1,38 @@
+{
+  "configuracion": {
+    "pct_cold": 10,
+    "n_productos_cold": 4761,
+    "n_productos_warm": 42857,
+    "seed": 42
+  },
+  "CNN1D_BPE_FastText": {
+    "cold": {
+      "HR@10": 0.2533990482664854,
+      "MRR@10": 0.032040998097252714,
+      "NDCG@10": 0.08002837305586738,
+      "n_usuarios": 17652
+    },
+    "warm": {
+      "HR@10": 0.7932088057893744,
+      "MRR@10": 0.46442206391800517,
+      "NDCG@10": 0.5434988882132824,
+      "n_usuarios": 164301
+    }
+  },
+  "Item_CF_coseno": {
+    "cold": {
+      "HR@10": 0.0,
+      "MRR@10": 0.0,
+      "NDCG@10": 0.0,
+      "n_usuarios": 17652
+    },
+    "warm": {
+      "HR@10": 0.8928308409565371,
+      "MRR@10": 0.6237947111779311,
+      "NDCG@10": 0.6882922031191581,
+      "n_usuarios": 164301
+    }
+  },
+  "ventaja_cold_pp": 25.34,
+  "ventaja_warm_pp": -9.96
+}

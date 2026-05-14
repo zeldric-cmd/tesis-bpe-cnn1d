@@ -1,0 +1,15 @@
+artifact_uri: file:///home/victor/tesis-bpe-cnn1d/notebooks/mlruns/628678511453728947/6b0ce8857e794dffa9186550cb159403/artifacts
+end_time: 1778648919396
+entry_point_name: ''
+experiment_id: '628678511453728947'
+lifecycle_stage: active
+run_id: 6b0ce8857e794dffa9186550cb159403
+run_name: CNN1D_BPR_v_final
+run_uuid: 6b0ce8857e794dffa9186550cb159403
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778648875821
+status: 4
+tags: []
+user_id: victor
